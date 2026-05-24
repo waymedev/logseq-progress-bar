@@ -1,0 +1,9 @@
+{
+  "id": "logseq-plugin-todo-db",
+  "title": "TODO Master (DB)",
+  "name": "logseq-plugin-todo-db",
+  "description": "DB-graph progress-bar plugin — port of logseq-plugin-todo-master. Inserts a {{renderer :todomaster}} macro that counts statuses in child blocks.",
+  "main": "dist/index.html",
+  "mode": "iframe",
+  "icon": "./logo.png"
+}

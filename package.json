@@ -1,0 +1,32 @@
+{
+  "name": "logseq-plugin-todo-db",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DB-graph port of pengx17/logseq-plugin-todo-master — inserts a {{renderer :todomaster}} macro that visualizes TODO/DOING/DONE counts as a progress bar.",
+  "main": "dist/index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run --config vitest.config.ts"
+  },
+  "dependencies": {
+    "@logseq/libs": "^0.3.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "typescript": "^5.6.0",
+    "vite": "^5.4.0",
+    "vite-plugin-logseq": "^1.1.2",
+    "vitest": "^2.1.0"
+  },
+  "logseq": {
+    "id": "logseq-plugin-todo-db",
+    "title": "TODO Master (DB)",
+    "icon": "./logo.png"
+  }
+}
