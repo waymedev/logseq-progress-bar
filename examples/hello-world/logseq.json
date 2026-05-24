@@ -1,0 +1,8 @@
+{
+  "id": "logseq-plugin-hello-world",
+  "title": "Hello World",
+  "name": "logseq-plugin-hello-world",
+  "description": "Minimal Logseq DB-graph plugin scaffold — pops a 'Hello World' toast on load.",
+  "main": "dist/index.html",
+  "mode": "iframe"
+}
