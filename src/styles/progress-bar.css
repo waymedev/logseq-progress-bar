@@ -1,0 +1,51 @@
+/* Injected into the host Logseq DOM via logseq.provideStyle(). */
+.tdb-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  vertical-align: middle;
+  font-size: 0.85em;
+  line-height: 1.4;
+}
+
+.tdb-bar__track {
+  position: relative;
+  display: inline-flex;
+  height: 0.65em;
+  width: 8em;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--ls-secondary-background-color, rgba(127, 127, 127, 0.2));
+}
+
+.tdb-bar__seg {
+  height: 100%;
+  transition: width 240ms ease;
+}
+
+.tdb-bar__label {
+  color: var(--ls-secondary-text-color, currentColor);
+  font-variant-numeric: tabular-nums;
+}
+
+.tdb-bar__label--counts {
+  display: none;
+}
+
+.tdb-bar:hover .tdb-bar__label--percent {
+  display: none;
+}
+
+.tdb-bar:hover .tdb-bar__label--counts {
+  display: inline;
+}
+
+.tdb-bar--empty .tdb-bar__label {
+  color: var(--ls-tertiary-text-color, #888);
+  font-style: italic;
+}
+
+.tdb-bar--missing .tdb-bar__label--error {
+  color: #ef4444;
+  font-style: italic;
+}
